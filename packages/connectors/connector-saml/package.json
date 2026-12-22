@@ -6,11 +6,11 @@
   "dependencies": {
     "@logto/connector-kit": "workspace:^",
     "@silverhand/essentials": "^2.9.1",
-    "fast-xml-parser": "^5.3.4",
+    "fast-xml-parser": "^5.12.1",
     "got": "^14.0.0",
     "samlify": "^2.13.0",
     "snakecase-keys": "^8.0.1",
-    "zod": "3.24.3"
+    "zod": "4.6.6"
   },
   "main": "./lib/index.js",
   "module": "./lib/index.js",
